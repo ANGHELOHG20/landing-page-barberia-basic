@@ -1,9 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
 
-/*font-family: "Bebas Neue", sans-serif; */
+/* font-family: "Bebas Neue", sans-serif; */
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -13,7 +13,14 @@
 
 body {
     font-family: "Poppins", sans-serif;
-    background-color: #1F1F1F;
+    background-color: #1f1f1f;
+}
+
+/* Para que nada reviente en móvil */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 .container {
@@ -54,11 +61,10 @@ body {
     float: left;
 }
 
-
 .menu .navbar ul li a {
     font-size: 18px;
     padding: 20px;
-    color: #FFFF;
+    color: #ffff;
     display: block;
 }
 
@@ -79,25 +85,35 @@ body {
     display: none;
 }
 
-.header-txt {
-    text-align: center;
-    margin-bottom: 45px;
+.header-content {
+    width: 100%;
+    padding: 140px 1.5rem 60px 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
 }
 
-.header-txt h1, span, h3 {
+.header-txt {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Antes: .header-txt h1, span, h3 (rompía todo) */
+.header-txt h1,
+.header-txt span {
     font-size: 110px;
     letter-spacing: 5px;
     text-transform: uppercase;
     font-family: "Bebas Neue", cursive;
     color: #cf2d3a;
-    margin-bottom: 15px;    
+    margin-bottom: 15px;
 }
 
 .header-txt span {
     font-size: 25px;
 }
 
-.header-txt p{
+.header-txt p {
     color: #afafaf;
     padding: 0 250px;
     margin: 25px 0;
@@ -106,14 +122,15 @@ body {
 .btn-1 {
     display: inline-block;
     padding: 11px 25px;
-    background-color:#cf2d3a;
-    color: #FFFF;
+    background-color: #cf2d3a;
+    color: #ffff;
     text-transform: uppercase;
     letter-spacing: 2px;
     font-size: 20px;
-    font-family: "Bebas Neue", sans-serif; 
+    font-family: "Bebas Neue", sans-serif;
     margin: 25px 0;
     border: 0;
+    cursor: pointer;
 }
 
 .btn-1:hover {
@@ -124,17 +141,22 @@ body {
     display: flex;
     justify-content: space-between;
     text-align: center;
+    gap: 1.5rem;
 }
 
 .dir h3 {
     font-size: 18px;
+    color: #ffff;
+    text-transform: uppercase;
 }
 
 .dir p {
     font-size: 22px;
-    color: #FFFFFF;
+    color: #ffffff;
     text-transform: uppercase;
 }
+
+/* NOSOTROS */
 
 .welcome {
     display: flex;
@@ -157,9 +179,9 @@ body {
 h2 {
     font-size: 90px;
     line-height: 100px;
-    color: #FFFF;
+    color: #ffff;
     text-transform: uppercase;
-    font-family: "Bebas Neue", cursive; 
+    font-family: "Bebas Neue", cursive;
     margin-bottom: 20px;
 }
 
@@ -172,6 +194,8 @@ p {
 .b1 {
     color: #cf2d3a;
 }
+
+/* SERVICIOS */
 
 .services {
     padding: 100px 0;
@@ -195,31 +219,38 @@ hr {
 
 .services-group {
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
     margin: 45px 0;
 }
 
 .services-1 {
     background-color: #070707;
     padding: 35px 25px;
-    margin: 0 10px;
     border-radius: 15px;
+    width: calc(33.333% - 20px);
+    min-width: 260px;
+    box-sizing: border-box;
 }
 
 .services-1 img {
-    width: 25px;
-    margin-bottom: 15px;
+    width: 40px;
+    margin: 0 auto 15px auto;
 }
 
 .services-1 h3 {
     font-size: 25px;
-    color: #FFFFFF;
+    color: #ffffff;
+    margin-bottom: 10px;
 }
 
 .services-1 a {
     color: cadetblue;
     font-size: 16px;
 }
+
+/* PRECIOS */
 
 .prices {
     display: flex;
@@ -246,7 +277,7 @@ tr {
 }
 
 th {
-    color: #FFFFFF;
+    color: #ffffff;
     padding-bottom: 15px;
 }
 
@@ -262,6 +293,8 @@ td {
     width: 50%;
 }
 
+/* BARBEROS */
+
 .personal {
     padding: 100px 0;
     text-align: center;
@@ -276,8 +309,9 @@ td {
 }
 
 .personal-group {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
     margin-bottom: 35px;
 }
 
@@ -288,20 +322,19 @@ td {
 .personal-1 img {
     width: 250px;
     border-radius: 15px;
-    margin-bottom: 25px;
+    margin: 0 auto 25px auto;
 }
 
 .personal-1 h3 {
     font-size: 22px;
+    color: #ffff;
 }
 
 .personal-1 p {
-    padding: 0 50px;
+    padding: 0 20px;
 }
 
-.personal-1 a {
-    color: red;
-}
+/* CONTACTO */
 
 .footer-bg {
     background-image: url(img/bg-2.png);
@@ -325,30 +358,52 @@ form {
 .campo {
     margin: 5px;
     padding: 20px 15px;
-    width: 250px;background-color: #0e0e0e;
+    width: 250px;
+    background-color: #0e0e0e;
     border: 1px solid red;
     outline: none;
     border-radius: 10px;
-    color: #FFFFFF;
-    font-size: 14px; 
+    color: #ffffff;
+    font-size: 14px;
 }
 
 textarea {
     width: 520px !important;
-
 }
 
-.footer-txt  {
+.footer-txt {
     text-align: center;
+    padding: 15px;
 }
 
-@media(max-width: 991px){
+/* BOTONES CONTACTO */
+.contact-buttons {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.contact-buttons .btn-1 {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+
+@media (max-width: 991px) {
     .menu {
         padding: 20px;
     }
+
     .menu label {
         display: initial;
     }
+
     .menu .navbar {
         position: absolute;
         top: 100%;
@@ -362,24 +417,25 @@ textarea {
         width: 100%;
     }
 
-    #menu:checked ~ .navbar{
+    #menu:checked~.navbar {
         display: initial;
     }
 
     .header {
-        min-height: 0vh;
+        min-height: auto;
     }
 
     .header-content {
-        padding: 80px 30px 50px 30px;
-    }
-
-    .header-txt {
-        margin-bottom: 15px;
+        padding: 120px 1.5rem 50px 1.5rem;
     }
 
     .header-txt h1 {
-        font-size: 90px;
+        font-size: 60px;
+        letter-spacing: 2px;
+    }
+
+    .header-txt span {
+        font-size: 26px;
     }
 
     .header-txt p {
@@ -389,6 +445,7 @@ textarea {
 
     .header-dir {
         flex-direction: column;
+        align-items: center;
     }
 
     .dir p {
@@ -396,7 +453,7 @@ textarea {
     }
 
     .welcome {
-        flex-direction: none;
+        flex-direction: column;
     }
 
     .welcome-1 {
@@ -405,13 +462,13 @@ textarea {
 
     .welcome-2 {
         width: 100%;
-        padding: 30px;
+        padding: 40px 1.5rem;
         text-align: center;
     }
 
-    h2{
-        font-size: 70px;
-        line-height: 80px;
+    h2 {
+        font-size: 48px;
+        line-height: 54px;
     }
 
     p {
@@ -419,20 +476,21 @@ textarea {
     }
 
     .services {
-        padding: 30px;
+        padding: 60px 1.5rem;
     }
 
-    .services-txt p{
+    .services-txt p {
         padding: 0;
     }
 
     .services-group {
         flex-direction: column;
-        margin: 0;
+        align-items: center;
     }
 
     .services-1 {
-        margin: 0 0 20px 0;
+        width: 100%;
+        max-width: 360px;
     }
 
     .prices {
@@ -441,36 +499,91 @@ textarea {
 
     .prices-1 {
         width: 100%;
-        padding: 30px;
+        padding: 40px 1.5rem;
         text-align: center;
     }
 
     table {
         margin: 25px 0 0 0;
     }
-    
+
     .prices-2 {
         display: none;
     }
 
     .personal {
-        padding: 30px;
+        padding: 60px 1.5rem;
     }
 
     .personal-group {
-        flex-direction: column;
-        margin-bottom: 0;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .personal-1 {
-        margin-bottom: 25px;
+    .personal-1 p {
+        padding: 0;
     }
 
     .footer-bg {
-        padding: 30px;
+        padding: 50px 1.5rem;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .campo-1 {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+    .campo {
+        width: 100%;
+        max-width: 100%;
     }
 
     textarea {
-        width: 250px !important;
+        width: 100% !important;
+        max-width: 100%;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-buttons .btn-1 {
+        width: 100%;
+        max-width: 320px;
+        justify-content: center;
+    }
+}
+
+/* Móvil chico */
+@media (max-width: 576px) {
+    .header-txt h1 {
+        font-size: 42px;
+    }
+
+    .header-txt span {
+        font-size: 20px;
+    }
+
+    h2 {
+        font-size: 32px;
+        line-height: 38px;
+    }
+
+    .services {
+        padding: 40px 1rem;
+    }
+
+    .personal-group {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bg {
+        padding: 40px 1rem;
     }
 }
